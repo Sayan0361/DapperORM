@@ -1,0 +1,3 @@
+﻿ALTER procedure [dbo].[EmployeeViewAll]
+as
+	select * from employee;

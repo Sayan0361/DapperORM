@@ -1,0 +1,18 @@
+﻿ALTER proc [dbo].[EmployeeAddOrEdit]
+@EmployeeID int,
+@Name varchar(50),
+@Position varchar(50),
+@Age int,
+@Salary int
+as
+	if @EmployeeID = 0
+		insert into Employee(Name,Position,Age,Salary)
+		VALUES (@Name,@Position,@Age,@Salary)
+	else
+		update Employee
+		set 
+			Name = @Name,
+			Position = @Position,
+			Age = @Age,
+			Salary = @Salary
+		where EmployeeID = @EmployeeID

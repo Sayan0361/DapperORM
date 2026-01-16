@@ -1,0 +1,4 @@
+﻿ALTER procedure [dbo].[EmployeeViewByID]
+@EmployeeID int
+as
+	select * from Employee where EmployeeID = @EmployeeID;

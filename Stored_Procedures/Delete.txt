@@ -1,0 +1,4 @@
+﻿ALTER proc [dbo].[EmployeeDeleteByID]
+@EmployeeID int
+as
+	delete from Employee where EmployeeID = @EmployeeID;
